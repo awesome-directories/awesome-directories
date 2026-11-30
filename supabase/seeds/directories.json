@@ -4701,5 +4701,17 @@
     "slug": "zumvu",
     "submission_url": "http://zumvu.com/make-profile.zvx",
     "url": "http://zumvu.com/make-profile.zvx"
+  },
+  {
+    "categories": [
+      "General"
+    ],
+    "description": "Free AI resource directory with task and free-access filters, comparison of up to three resources, downloadable shortlists, and free API guides. Accepts free editorial suggestions for tools, APIs, open models, and learning resources; publication and ranking are not guaranteed.",
+    "is_active": true,
+    "name": "FreeAI Go",
+    "pricing_type": "free",
+    "slug": "freeai-go",
+    "submission_url": "https://www.freeaigo.com/submit/",
+    "url": "https://www.freeaigo.com/"
   }
 ]
