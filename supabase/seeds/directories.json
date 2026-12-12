@@ -2099,8 +2099,8 @@
     "name": "Merchant Circle",
     "pricing_type": "free",
     "slug": "merchant-circle",
-    "submission_url": "https://www.merchantcircle.com/signup/#\u00e2\u20ac\u00b9",
-    "url": "https://www.merchantcircle.com/signup/#\u00e2\u20ac\u00b9"
+    "submission_url": "https://www.merchantcircle.com/signup/#â€¹",
+    "url": "https://www.merchantcircle.com/signup/#â€¹"
   },
   {
     "categories": [
@@ -2687,6 +2687,21 @@
     "slug": "rweb-dev",
     "submission_url": "http://reddit.com/r/webdev",
     "url": "http://reddit.com/r/webdev"
+  },
+  {
+    "categories": [
+      "General",
+      "SaaS"
+    ],
+    "description": "Weekly launch board for indie makers. Launching is free: products sit on the weekly board and collect upvotes, and a verified RankCert badge on your site turns the listing link dofollow. Premium $39 one-time.",
+    "domain_rating": 45,
+    "is_active": true,
+    "is_dofollow": true,
+    "name": "RankCert",
+    "pricing_type": "freemium",
+    "slug": "rankcert",
+    "submission_url": "https://rankcert.com/home/products/new",
+    "url": "https://rankcert.com"
   },
   {
     "categories": [
