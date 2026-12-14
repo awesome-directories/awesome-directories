@@ -4356,6 +4356,21 @@
   },
   {
     "categories": [
+      "General",
+      "SaaS"
+    ],
+    "description": "Reviewed directory of useful apps, AI tools, and websites. Free listings receive a dofollow review-page link with a verified badge, or $9 one-time Featured.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": true,
+    "name": "UsefulShelf",
+    "pricing_type": "freemium",
+    "slug": "usefulshelf",
+    "submission_url": "https://usefulshelf.co/submit",
+    "url": "https://usefulshelf.co"
+  },
+  {
+    "categories": [
       "General"
     ],
     "description": "Submit your product to Valuer to reach your target audience.",
