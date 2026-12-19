@@ -2690,6 +2690,21 @@
   },
   {
     "categories": [
+      "General",
+      "SaaS"
+    ],
+    "description": "Weekly launch board for indie makers. Launching is free: products sit on the weekly board and collect upvotes, and a verified RankCert badge on your site turns the listing link dofollow. Premium $39 one-time.",
+    "domain_rating": 45,
+    "is_active": true,
+    "is_dofollow": true,
+    "name": "RankCert",
+    "pricing_type": "freemium",
+    "slug": "rankcert",
+    "submission_url": "https://rankcert.com/home/products/new",
+    "url": "https://rankcert.com"
+  },
+  {
+    "categories": [
       "General"
     ],
     "description": "Submit your product to ReadWrite to reach your target audience.",
