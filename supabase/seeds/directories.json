@@ -4140,6 +4140,48 @@
     "categories": [
       "General"
     ],
+    "description": "Directory of AI tools. Free listing with a badge on your site, or $19 one-time for a Featured listing that goes live the same day with no badge. No account needed.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": true,
+    "name": "TheAIToolsDir",
+    "pricing_type": "freemium",
+    "slug": "theaitoolsdir",
+    "submission_url": "https://theaitoolsdir.com/submit/",
+    "url": "https://theaitoolsdir.com"
+  },
+  {
+    "categories": [
+      "Dev Tools"
+    ],
+    "description": "Directory of developer tools. Free listing with a badge on your site, or $19 one-time for a Featured listing that goes live the same day with no badge. No account needed.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": true,
+    "name": "TheDevToolsDir",
+    "pricing_type": "freemium",
+    "slug": "thedevtoolsdir",
+    "submission_url": "https://thedevtoolsdir.com/submit/",
+    "url": "https://thedevtoolsdir.com"
+  },
+  {
+    "categories": [
+      "SaaS"
+    ],
+    "description": "Directory of SaaS products. Free listing with a badge on your site, or $19 one-time for a Featured listing that goes live the same day with no badge. No account needed.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": true,
+    "name": "TheSaaSDir",
+    "pricing_type": "freemium",
+    "slug": "thesaasdir",
+    "submission_url": "https://thesaasdir.com/submit/",
+    "url": "https://thesaasdir.com"
+  },
+  {
+    "categories": [
+      "General"
+    ],
     "description": "Submit your product to Thing Testing to reach your target audience.",
     "is_active": true,
     "name": "Thing Testing",
