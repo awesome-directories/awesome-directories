@@ -497,6 +497,20 @@
     "categories": [
       "General"
     ],
+    "description": "Directory of apps and websites for astrology, tarot, numerology and other divination. Free listing through a web form or a submission API; no account or badge needed. The submitter confirms their email and verifies the website, an AI review runs once a day and up to 3 approved tools go live per day.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": false,
+    "name": "Astrology Apps Directory",
+    "pricing_type": "free",
+    "slug": "astrology-apps-directory",
+    "submission_url": "https://astrologyappsdirectory.com/submit",
+    "url": "https://astrologyappsdirectory.com"
+  },
+  {
+    "categories": [
+      "General"
+    ],
     "description": "Submit your product to Awesome India to reach your target audience.",
     "is_active": true,
     "name": "Awesome India",
@@ -1089,6 +1103,20 @@
   },
   {
     "categories": [
+      "Education"
+    ],
+    "description": "Directory of apps and websites for studying and teaching. Free listing through a web form, a submission API or an MCP server; no account or badge needed. The submitter confirms their email and verifies the website, an AI review runs once a day and up to 3 approved tools go live per day.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": false,
+    "name": "EdTechDir",
+    "pricing_type": "free",
+    "slug": "edtechdir",
+    "submission_url": "https://edtechdir.com/submit",
+    "url": "https://edtechdir.com"
+  },
+  {
+    "categories": [
       "General"
     ],
     "description": "Submit your product to Elpha to reach your target audience.",
@@ -1158,6 +1186,20 @@
     "slug": "f6s",
     "submission_url": "https://www.f6s.com",
     "url": "https://www.f6s.com"
+  },
+  {
+    "categories": [
+      "General"
+    ],
+    "description": "Directory of apps and websites for faith life and church work, such as Bible study, prayer and church management. Free listing through a web form or a submission API; no account or badge needed. The submitter confirms their email and verifies the website, an AI review runs once a day and up to 3 approved apps go live per day.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": false,
+    "name": "FaithAppDir",
+    "pricing_type": "free",
+    "slug": "faithappdir",
+    "submission_url": "https://faithappdir.com/submit",
+    "url": "https://faithappdir.com"
   },
   {
     "categories": [
@@ -2128,6 +2170,20 @@
   },
   {
     "categories": [
+      "Education"
+    ],
+    "description": "Directory of apps and websites for learning, practicing and writing music. Free listing through a web form or a submission API; no account or badge needed. The submitter confirms their email and verifies the website, an AI review runs once a day and up to 3 approved tools go live per day.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": false,
+    "name": "MusicToolDir",
+    "pricing_type": "free",
+    "slug": "musictooldir",
+    "submission_url": "https://musictooldir.com/submit",
+    "url": "https://musictooldir.com"
+  },
+  {
+    "categories": [
       "General"
     ],
     "description": "Submit your product to My Startup Tool to reach your target audience.",
@@ -2397,6 +2453,20 @@
     "slug": "post-make",
     "submission_url": "https://postmake.io/submit",
     "url": "https://postmake.io/submit"
+  },
+  {
+    "categories": [
+      "General"
+    ],
+    "description": "Directory of browser-playable games. Free listing through a web form, a submission API or an MCP server; no account or badge needed. The maker confirms their email, adds a cover and verifies the game page, and up to 3 approved games go live per UTC day.",
+    "domain_rating": null,
+    "is_active": true,
+    "is_dofollow": false,
+    "name": "Post My Game",
+    "pricing_type": "free",
+    "slug": "post-my-game",
+    "submission_url": "https://postmygame.com/submit",
+    "url": "https://postmygame.com"
   },
   {
     "categories": [
