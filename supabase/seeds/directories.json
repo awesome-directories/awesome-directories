@@ -2099,8 +2099,8 @@
     "name": "Merchant Circle",
     "pricing_type": "free",
     "slug": "merchant-circle",
-    "submission_url": "https://www.merchantcircle.com/signup/#\u00e2\u20ac\u00b9",
-    "url": "https://www.merchantcircle.com/signup/#\u00e2\u20ac\u00b9"
+    "submission_url": "https://www.merchantcircle.com/signup/#â€¹",
+    "url": "https://www.merchantcircle.com/signup/#â€¹"
   },
   {
     "categories": [
@@ -4701,5 +4701,18 @@
     "slug": "zumvu",
     "submission_url": "http://zumvu.com/make-profile.zvx",
     "url": "http://zumvu.com/make-profile.zvx"
+  },
+  {
+    "categories": [
+      "AI",
+      "SaaS"
+    ],
+    "description": "Russian-language AI tools directory with verified pricing, payment methods, platform filters, curated collections, alternatives, and free tool submissions.",
+    "is_active": true,
+    "name": "AI Webcatalog",
+    "pricing_type": "free",
+    "slug": "ai-webcatalog",
+    "submission_url": "https://ai-webcatalog.space/ru/submit",
+    "url": "https://ai-webcatalog.space/ru"
   }
 ]
