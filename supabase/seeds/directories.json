@@ -4701,5 +4701,19 @@
     "slug": "zumvu",
     "submission_url": "http://zumvu.com/make-profile.zvx",
     "url": "http://zumvu.com/make-profile.zvx"
+  },
+  {
+    "categories": [
+      "General",
+      "SaaS",
+      "Startup"
+    ],
+    "description": "Curated SaaS and web product directory and weekly tournament launchpad (DR 55) with a public keyless Agent Submission API (POST /api/agent/submit, /llms.txt).",
+    "is_active": true,
+    "name": "RankInPublic",
+    "pricing_type": "free",
+    "slug": "rankinpublic",
+    "submission_url": "https://rankinpublic.xyz/agents",
+    "url": "https://rankinpublic.xyz"
   }
 ]
