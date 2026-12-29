@@ -135,6 +135,19 @@
   },
   {
     "categories": [
+      "General",
+      "SaaS"
+    ],
+    "description": "Find alternatives to Big Tech apps and compare ownership, country, licensing and price using dated sources.",
+    "is_active": true,
+    "name": "Altworthy",
+    "pricing_type": "free",
+    "slug": "altworthy",
+    "submission_url": "https://altworthy.com/submit",
+    "url": "https://altworthy.com"
+  },
+  {
+    "categories": [
       "General"
     ],
     "description": "Submit your product to American Inno to reach your target audience.",

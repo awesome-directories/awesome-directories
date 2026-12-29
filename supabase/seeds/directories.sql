@@ -13,6 +13,7 @@ INSERT INTO directories (
   ('alpha-digits', 'Alpha Digits', 'https://alphadigits.com', '{General}', 'free', true, 'Submit your product to Alpha Digits to reach your target audience.', 'https://alphadigits.com', NULL, false),
   ('alternative-to', 'Alternative To', 'https://alternativeto.net', '{General}', 'free', true, 'Submit your product to Alternative To to reach your target audience.', 'https://alternativeto.net', NULL, false),
   ('alternativeto', 'AlternativeTo', 'https://alternativeto.net', '{General}', 'free', true, 'Submit your product to AlternativeTo to reach your target audience.', 'https://alternativeto.net', NULL, false),
+  ('altworthy', 'Altworthy', 'https://altworthy.com', '{General,SaaS}', 'free', true, 'Find alternatives to Big Tech apps and compare ownership, country, licensing and price using dated sources.', 'https://altworthy.com/submit', NULL, false),
   ('american-inno', 'American Inno', 'https://www.americaninno.com/post-a-star', '{General}', 'free', true, 'Submit your product to American Inno to reach your target audience.', 'https://www.americaninno.com/post-a-star', NULL, false),
   ('american-startups', 'American Startups', 'https://americanstartups.com/share-your-s', '{General}', 'free', true, 'Submit your product to American Startups to reach your target audience.', 'https://americanstartups.com/share-your-s', NULL, false),
   ('amfibi', 'Amfibi', 'http://www.amfibi.com', '{General}', 'free', true, 'Submit your product to Amfibi to reach your target audience.', 'http://www.amfibi.com', NULL, false),
